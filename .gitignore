@@ -1,0 +1,4 @@
+#Ignores All the files or folders mentioned here 
+# which mudt Not be tracked by git
+
+.env
